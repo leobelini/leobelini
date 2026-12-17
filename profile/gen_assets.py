@@ -40,6 +40,10 @@ def header():
         f'<rect width="{W}" height="{H}" rx="16" fill="url(#glow)"/>',
         f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="16" fill="none" stroke="{BORDER}"/>',
         text(40, 38, "// fluxo: carreira.run()", 12, MUTED, MONO),
+        # status: aberto a novas experiências (pílula pulsante no canto)
+        f'<rect x="{W-292}" y="18" width="262" height="28" rx="14" fill="{GREEN}" fill-opacity=".10" stroke="{GREEN}" stroke-opacity=".5"/>'
+        f'<circle cx="{W-274}" cy="32" r="4.5" fill="{GREEN}"><animate attributeName="opacity" values="1;.25;1" dur="1.6s" repeatCount="indefinite"/></circle>'
+        + text(W - 262, 36.5, "aberto a novas experiências", 12, GREEN, MONO, 700),
     ]
     # título com entrada suave
     body.append(

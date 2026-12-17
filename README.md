@@ -59,9 +59,7 @@ O que mais me anima é quando o código encosta no mundo físico: balança de pr
 
 <div align="center">
 
-<!-- Quando quiser avisar que está aberto a propostas, descomente a linha abaixo:
-<p><em>Aberto a oportunidades remotas como dev frontend sênior ou full stack.</em></p>
--->
+<p><b>Estou em busca de novas experiências.</b><br/>Procuro oportunidades como dev frontend sênior ou full stack, de preferência remotas. Se o seu time precisa de alguém assim, vamos conversar.</p>
 
 <a href="https://lsbelini.dev/">Portfólio</a> · <a href="https://www.linkedin.com/in/leobelini/">LinkedIn</a> · <a href="https://github.com/leobelini?tab=repositories">Repositórios</a>
 
