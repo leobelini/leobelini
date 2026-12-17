@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 184" width="440" height="184" role="img">
+<title>storage-openkore-latam: Programa em Go e React para controlar várias contas de Ragnarok. Nem todo projeto precisa ser sério.</title>
+<defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#25304a" fill-opacity=".55"/></pattern></defs>
+<defs><clipPath id="c"><rect width="440" height="184" rx="14"/></clipPath><linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#fb923c" stop-opacity="0"/><stop offset="1" stop-color="#fb923c"/></linearGradient></defs>
+<rect width="440" height="184" rx="14" fill="#111827"/>
+<rect width="440" height="184" rx="14" fill="url(#dots)" opacity=".5"/>
+<rect x=".5" y=".5" width="439" height="183" rx="14" fill="none" stroke="#25304a"/>
+<g clip-path="url(#c)"><rect x="-160" y="0" width="160" height="3" fill="url(#t)"><animate attributeName="x" values="-160;440;440" keyTimes="0;.6;1" dur="4.5s" repeatCount="indefinite"/></rect></g>
+<text x="24" y="34" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" font-weight="600" fill="#fb923c" text-anchor="start" >// go · diversão</text>
+<text x="24" y="64" font-family="'Segoe UI',Inter,system-ui,-apple-system,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="800" fill="#e5e9f2" text-anchor="start" >storage-openkore-latam</text>
+<text x="24" y="90" font-family="'Segoe UI',Inter,system-ui,-apple-system,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="400" fill="#b8c0d4" text-anchor="start" >Programa em Go e React para controlar várias contas de</text>
+<text x="24" y="108" font-family="'Segoe UI',Inter,system-ui,-apple-system,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="400" fill="#b8c0d4" text-anchor="start" >Ragnarok. Nem todo projeto precisa ser sério.</text>
+<rect x="24" y="146" width="31" height="22" rx="11" fill="#fb923c" fill-opacity=".10" stroke="#fb923c" stroke-opacity=".40"/><text x="39.5" y="161" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="600" fill="#fb923c" text-anchor="middle" >Go</text><rect x="61" y="146" width="52" height="22" rx="11" fill="#fb923c" fill-opacity=".10" stroke="#fb923c" stroke-opacity=".40"/><text x="87.0" y="161" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="600" fill="#fb923c" text-anchor="middle" >React</text><rect x="119" y="146" width="86" height="22" rx="11" fill="#fb923c" fill-opacity=".10" stroke="#fb923c" stroke-opacity=".40"/><text x="162.0" y="161" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="600" fill="#fb923c" text-anchor="middle" >TypeScript</text>
+<text x="416" y="34" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="16" font-weight="400" fill="#8a94ab" text-anchor="end" >↗</text>
+</svg>
